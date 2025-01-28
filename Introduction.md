@@ -5,4 +5,4 @@ This wiki will be documenting my homelab experience.
 * Reverse Proxy and Load Balancing (NginxProxyManager)
 * Gaming (Parsec/Moonlight)
 * Personal web apps
-* CI/CD
+* CI/CD + Build hosts
